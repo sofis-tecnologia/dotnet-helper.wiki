@@ -1,4 +1,6 @@
 # DotNetCore Helper
+
+
 ## Getting Started
 
 ### Prerequisites
@@ -22,8 +24,5 @@ Type on terminal in anywhere:
 yo dthp
 ```
 You'll see:
-***
+
 ![Alt text](https://github.com/sofis-tecnologia/dotnet-helper/blob/master/generator-dotnet-helper/src/app.png)
-
-
-
